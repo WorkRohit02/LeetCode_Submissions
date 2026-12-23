@@ -68,6 +68,7 @@ Happy Coding! 🚀
 | [0011-container-with-most-water](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0014-longest-common-prefix) |
 | [0033-search-in-rotated-sorted-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0036-valid-sudoku](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0041-first-missing-positive) |
 | [0056-merge-intervals](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0063-unique-paths-ii) |
@@ -124,6 +125,7 @@ Happy Coding! 🚀
 ## Hash Table
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0141-linked-list-cycle) |
 | [0242-valid-anagram](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0242-valid-anagram) |
@@ -338,6 +340,7 @@ Happy Coding! 🚀
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0036-valid-sudoku) |
 | [0063-unique-paths-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0064-minimum-path-sum) |
 ## Memoization
