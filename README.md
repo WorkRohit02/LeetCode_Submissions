@@ -79,6 +79,7 @@ Happy Coding! 🚀
 | [0162-find-peak-element](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0198-house-robber) |
+| [0289-game-of-life](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0289-game-of-life) |
 | [0503-next-greater-element-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0739-daily-temperatures) |
@@ -343,6 +344,7 @@ Happy Coding! 🚀
 | [0036-valid-sudoku](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0036-valid-sudoku) |
 | [0063-unique-paths-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0064-minimum-path-sum) |
+| [0289-game-of-life](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0289-game-of-life) |
 ## Memoization
 |  |
 | ------- |
@@ -351,4 +353,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0062-unique-paths) |
+## Simulation
+|  |
+| ------- |
+| [0289-game-of-life](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0289-game-of-life) |
 <!---LeetCode Topics End-->
