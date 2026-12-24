@@ -94,6 +94,7 @@ Happy Coding! 🚀
 | [0062-unique-paths](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0189-rotate-array) |
+| [0224-basic-calculator](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0342-power-of-four) |
@@ -142,6 +143,7 @@ Happy Coding! 🚀
 | [0022-generate-parentheses](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0022-generate-parentheses) |
 | [0044-wildcard-matching](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0044-wildcard-matching) |
 | [0125-valid-palindrome](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0125-valid-palindrome) |
+| [0224-basic-calculator](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0257-binary-tree-paths) |
 | [0678-valid-parenthesis-string](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0678-valid-parenthesis-string) |
@@ -158,6 +160,7 @@ Happy Coding! 🚀
 | [0044-wildcard-matching](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0342-power-of-four) |
@@ -220,6 +223,7 @@ Happy Coding! 🚀
 | [0145-binary-tree-postorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0173-binary-search-tree-iterator) |
+| [0224-basic-calculator](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0224-basic-calculator) |
 | [0232-implement-queue-using-stacks](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0232-implement-queue-using-stacks) |
 | [0503-next-greater-element-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0678-valid-parenthesis-string) |
