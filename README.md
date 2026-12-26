@@ -298,6 +298,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0101-symmetric-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -317,6 +318,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0114-flatten-binary-tree-to-linked-list) |
@@ -333,6 +335,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0098-validate-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0101-symmetric-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -376,6 +379,7 @@ Happy Coding! 🚀
 ## Binary Search Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0098-validate-binary-search-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0938-range-sum-of-bst](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0938-range-sum-of-bst) |
