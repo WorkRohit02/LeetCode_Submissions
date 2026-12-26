@@ -108,6 +108,7 @@ Happy Coding! 🚀
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0125-valid-palindrome](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0148-sort-list) |
 | [0189-rotate-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0189-rotate-array) |
 | [0876-middle-of-the-linked-list](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0876-middle-of-the-linked-list) |
@@ -136,6 +137,7 @@ Happy Coding! 🚀
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0242-valid-anagram](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0242-valid-anagram) |
 ## String
 |  |
@@ -183,6 +185,7 @@ Happy Coding! 🚀
 | [0092-reverse-linked-list-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0092-reverse-linked-list-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0141-linked-list-cycle](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0147-insertion-sort-list](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0206-reverse-linked-list) |
@@ -193,6 +196,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0142-linked-list-cycle-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
