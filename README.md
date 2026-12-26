@@ -79,6 +79,7 @@ Happy Coding! 🚀
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0134-gas-station](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0134-gas-station) |
+| [0137-single-number-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0189-rotate-array) |
@@ -172,6 +173,7 @@ Happy Coding! 🚀
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0342-power-of-four) |
 ## Linked List
