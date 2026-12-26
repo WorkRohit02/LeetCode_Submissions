@@ -79,6 +79,7 @@ Happy Coding! 🚀
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0134-gas-station](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0134-gas-station) |
+| [0152-maximum-product-subarray](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0198-house-robber) |
@@ -249,6 +250,7 @@ Happy Coding! 🚀
 | [0063-unique-paths-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0070-climbing-stairs) |
+| [0152-maximum-product-subarray](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0198-house-robber) |
 | [0678-valid-parenthesis-string](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0746-min-cost-climbing-stairs) |
