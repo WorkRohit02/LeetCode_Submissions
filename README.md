@@ -121,6 +121,7 @@ Happy Coding! 🚀
 | [0004-median-of-two-sorted-arrays](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0162-find-peak-element) |
+| [0222-count-complete-tree-nodes](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0222-count-complete-tree-nodes) |
 | [0704-binary-search](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0704-binary-search) |
 ## Sorting
 |  |
@@ -174,6 +175,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0137-single-number-ii) |
+| [0222-count-complete-tree-nodes](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0342-power-of-four) |
 ## Linked List
@@ -314,6 +316,7 @@ Happy Coding! 🚀
 | [0145-binary-tree-postorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0199-binary-tree-right-side-view) |
+| [0222-count-complete-tree-nodes](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0257-binary-tree-paths](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0543-diameter-of-binary-tree) |
@@ -352,6 +355,7 @@ Happy Coding! 🚀
 | [0145-binary-tree-postorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0199-binary-tree-right-side-view) |
+| [0222-count-complete-tree-nodes](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0257-binary-tree-paths](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0543-diameter-of-binary-tree) |
