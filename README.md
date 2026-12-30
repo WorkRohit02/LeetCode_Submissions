@@ -90,6 +90,7 @@ Happy Coding! 🚀
 | [0704-binary-search](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0746-min-cost-climbing-stairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -144,6 +145,7 @@ Happy Coding! 🚀
 | [0141-linked-list-cycle](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0242-valid-anagram](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0242-valid-anagram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -156,6 +158,7 @@ Happy Coding! 🚀
 | [0242-valid-anagram](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0257-binary-tree-paths) |
 | [0678-valid-parenthesis-string](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0678-valid-parenthesis-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Trie
 |  |
 | ------- |
@@ -419,4 +422,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0173-binary-search-tree-iterator) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
