@@ -91,6 +91,7 @@ Happy Coding! 🚀
 | [0704-binary-search](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0746-min-cost-climbing-stairs) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
@@ -249,6 +250,7 @@ Happy Coding! 🚀
 | [0503-next-greater-element-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0739-daily-temperatures) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -287,6 +289,7 @@ Happy Coding! 🚀
 | [0084-largest-rectangle-in-histogram](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0503-next-greater-element-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0739-daily-temperatures) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Database
 |  |
 | ------- |
@@ -333,6 +336,7 @@ Happy Coding! 🚀
 | [0572-subtree-of-another-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0572-subtree-of-another-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0938-range-sum-of-bst](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0938-range-sum-of-bst) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -374,6 +378,7 @@ Happy Coding! 🚀
 | [0572-subtree-of-another-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0572-subtree-of-another-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0938-range-sum-of-bst](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0938-range-sum-of-bst) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Backtracking
 |  |
 | ------- |
@@ -407,6 +412,7 @@ Happy Coding! 🚀
 | [0173-binary-search-tree-iterator](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0938-range-sum-of-bst](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0938-range-sum-of-bst) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Matrix
 |  |
 | ------- |
