@@ -86,6 +86,7 @@ Happy Coding! 🚀
 | [0189-rotate-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0198-house-robber) |
 | [0289-game-of-life](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0289-game-of-life) |
+| [0347-top-k-frequent-elements](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0347-top-k-frequent-elements) |
 | [0503-next-greater-element-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0739-daily-temperatures) |
@@ -134,6 +135,7 @@ Happy Coding! 🚀
 | [0147-insertion-sort-list](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0347-top-k-frequent-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -145,6 +147,7 @@ Happy Coding! 🚀
 | [0141-linked-list-cycle](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0242-valid-anagram](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0347-top-k-frequent-elements) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
@@ -215,10 +218,12 @@ Happy Coding! 🚀
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0148-sort-list](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0148-sort-list) |
+| [0347-top-k-frequent-elements](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0023-merge-k-sorted-lists) |
+| [0347-top-k-frequent-elements](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0347-top-k-frequent-elements) |
 ## Merge Sort
 |  |
 | ------- |
@@ -425,9 +430,18 @@ Happy Coding! 🚀
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0347-top-k-frequent-elements) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Graph Theory
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/1791-find-center-of-star-graph) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
