@@ -128,6 +128,7 @@ Happy Coding! 🚀
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0162-find-peak-element) |
 | [0222-count-complete-tree-nodes](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0704-binary-search) |
 ## Sorting
 |  |
@@ -464,4 +465,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0572-subtree-of-another-tree) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
