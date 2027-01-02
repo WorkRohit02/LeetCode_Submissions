@@ -68,6 +68,7 @@ Happy Coding! 🚀
 | [0004-median-of-two-sorted-arrays](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0014-longest-common-prefix) |
+| [0031-next-permutation](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0036-valid-sudoku](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0041-first-missing-positive) |
@@ -111,6 +112,7 @@ Happy Coding! 🚀
 | ------- |
 | [0011-container-with-most-water](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0031-next-permutation](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0125-valid-palindrome](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0125-valid-palindrome) |
