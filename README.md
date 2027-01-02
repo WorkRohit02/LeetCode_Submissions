@@ -153,6 +153,7 @@ Happy Coding! 🚀
 | [0142-linked-list-cycle-ii](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0142-linked-list-cycle-ii) |
 | [0242-valid-anagram](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0347-top-k-frequent-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
@@ -166,6 +167,7 @@ Happy Coding! 🚀
 | [0242-valid-anagram](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0257-binary-tree-paths) |
 | [0678-valid-parenthesis-string](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/0678-valid-parenthesis-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/WorkRohit02/LeetCode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Trie
 |  |
